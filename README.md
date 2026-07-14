@@ -407,6 +407,15 @@ MIT License
 
 ---
 
+## 📮 联系方式 / 反馈
+
+如果在配置过程中遇到问题，或者有更好的建议，欢迎通过以下方式联系我：
+
+1. **提交 Issue**：你可以直接在 GitHub 仓库中提交 [Issue](https://github.com/1279584636/CQU-Campus-Network-Remote-Streaming/issues) 描述你的问题。
+2. **邮箱**：1279584636@qq.com
+
+---
+
 ## 🙏 贡献
 
 欢迎提交 Issue 或 PR！
